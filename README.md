@@ -290,6 +290,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 Frontend workspaces and chat interfaces with built-in agent plugins and tool-use capabilities.
 
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - All-in-one AI application with RAG, agents, and multi-model support for desktop and Docker (🏷️ `TypeScript` `Docker` `Desktop`).
+- [ChatTable](https://github.com/Garyxie-ing/chattable) - Multi-AI group chat roundtable where GPT, DeepSeek, Claude and other models discuss together in meeting modes with auto minutes and votes (🏷️ `TypeScript` `Web`).
 - [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) - Data interaction platform with local LLM support for 100% private database and analytics agents (🏷️ `Python` `Database` `Web`).
 - [LibreChat](https://github.com/danny-avila/LibreChat) - Self-hosted multi-model chat interface supporting all major AI providers with access control (🏷️ `TypeScript` `Docker` `Web`).
 - [LobeHub](https://lobehub.com/) - Modern platform for hybrid work and AI-driven collaboration with extensible agent teams and rapid integration (🏷️ `TypeScript` `Next.js` `Web`).
