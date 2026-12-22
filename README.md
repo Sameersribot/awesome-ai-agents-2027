@@ -260,6 +260,7 @@ Sandboxes, web scrapers, browser automation, and networking layers that agents d
 
 ## Safety Guardrails and Observability
 
+- [Agent Cost Guard](https://github.com/iiankitsingh/agent-cost-guard) - Offline CLI that estimates AI agent token cost across models and exits with code 2 if a run would cross a set budget cap.
 - [Agent OS](https://github.com/buildermethods/agent-os) - Kernel architecture for governing autonomous AI agents with policy enforcement (🏷️ `Python` `Policy` `SDK`).
 - [AgentDoG](https://github.com/AI45Lab/AgentDoG) - Diagnostic guardrails that analyze full agent execution trajectories to detect instruction hijacking and tool misuse (🏷️ `Python` `Diagnostics` `SDK`).
 - [AgentGuard](https://github.com/cyberark/agent-guard) - Runtime observability and guardrails for AI agents with loop detection and anomaly alerts (🏷️ `Python` `CyberArk` `SDK`).
